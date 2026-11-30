@@ -41,3 +41,23 @@ val1 = True
 val2 = False 
 print("AND operater",val1 and val2)
 print("OR operater", val1 or val2)
+
+
+#output
+31
+-7
+228
+0.631578947368421
+12
+319479999370622926848
+False
+True
+True
+False
+20
+True
+False
+False
+True
+AND operater False
+OR operater True
