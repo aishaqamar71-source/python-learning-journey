@@ -15,8 +15,8 @@ This repository documents my journey of learning Python programming as a beginne
 - Coding exercises
 - Practical examples
 - Mini-projects
-- Code outputs and screenshots
-
+- Code outputs and 
+- VS Code
 ## Tools Used
 - Python
 - Visual Studio Code
