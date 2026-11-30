@@ -13,3 +13,22 @@ print("12")
 print("60")
 print("60+12")
 print(60+12)
+
+
+#OUTPUT
+
+Hello Aisha
+botany
+Aloe vera
+Neem
+Tulsi
+bamboo
+Rose
+Lily
+Tulip
+Turkey
+Aloevera Neem Tulsi Bamboo Rose Lily Tulip Turkey
+12
+60
+60+12
+72
