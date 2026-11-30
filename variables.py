@@ -24,3 +24,18 @@ print("HELLO WORLD")
 Multi-line
 coments
 """
+
+#OUTPUT
+
+Botany
+110
+110.5
+My favourite subject is : Botany
+Botany book has : 110
+Botany price is : 110.5
+Botany
+<class 'str'>
+<class 'int'>
+<class 'float'>
+<class 'bool'>
+HELLO WORLD
